@@ -1,0 +1,46 @@
+{
+  "slides": [
+    {
+      "image": "LevelDesign.jpg",
+      "title": "Get Custom Levels for Your Game",
+      "description": "We design and playtest levels specifically for your game, using your existing mechanics and level editor.",
+      "deliverables": "• Ready-to-use levels integrated into your project\n• Balanced difficulty and progression\n• Playtested objectives and move limits",
+      "impact": "Keep players engaged longer and increase opportunities for monetization."
+    },
+    {
+      "image": "Metagame.jpg",
+      "title": "Add Long-Term Progression",
+      "description": "We build or expand your Unity metagame so puzzle wins unlock new areas, decorations, or upgrades.",
+      "deliverables": "• A metagame built into your Unity project\n• A progression path tied to puzzle wins\n• Unlocks and rewards tuned to your game",
+      "impact": "Give players a reason to return after the first few sessions and create more opportunities for upgrade sales."
+    },
+    {
+      "image": "DropOff.jpg",
+      "title": "Find Out Why Players Quit",
+      "description": "We review your level data and compare retries, completions, and exits to find where players stop progressing.",
+      "deliverables": "• A ranked list of levels with the biggest drop-offs\n• Specific fixes for frustrating levels\n• A plan to measure whether the changes work",
+      "impact": "Address the levels most likely to cost you players and improve lifetime revenue."
+    },
+    {
+      "image": "Economy.jpg",
+      "title": "Balance Your Game Economy",
+      "description": "We compare what players earn in your game with what they spend on boosters and extra moves.",
+      "deliverables": "• A balance sheet for level rewards and item prices\n• A breakdown of where players run short or accumulate currency\n• Recommended changes to rewards and prices",
+      "impact": "Make progress and purchases feel worthwhile so more players have a reason to buy again."
+    },
+    {
+      "image": "Offers.jpg",
+      "title": "Increase In-App Purchases",
+      "description": "We design offers for your game, from starter packs for new players to extra moves after a close loss.",
+      "deliverables": "• Bundle contents and recommended prices\n• Audience rules for each offer\n• A schedule for when each offer appears",
+      "impact": "Show players relevant offers at the right moment to improve purchase conversion."
+    },
+    {
+      "image": "LiveEvents.jpg",
+      "title": "Bring Players Back with Live Events",
+      "description": "We plan tournaments, treasure hunts, and seasonal challenges around your game. We can also build and run them.",
+      "deliverables": "• An event calendar tailored to your game\n• Event rules, milestones, and rewards\n• A plan for launching and running each event",
+      "impact": "Give players new reasons to return between updates, increasing how often they play."
+    }
+  ]
+}
