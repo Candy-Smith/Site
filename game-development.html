@@ -261,6 +261,14 @@ h1 em, h2 em { color: var(--pink); font-style: normal; }
   html { scroll-behavior: auto; }
 }
   </style>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FLQSE2H9BD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-FLQSE2H9BD');
+  </script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -490,6 +498,10 @@ h1 em, h2 em { color: var(--pink); font-style: normal; }
   </footer>
 
   <script>
+    document.querySelector('#project-form button[type="submit"]').addEventListener('click', () => {
+      gtag('event', 'project_form_submit_click');
+    });
+
     document.getElementById('project-form').addEventListener('submit', async (event) => {
       event.preventDefault();
       const form = event.currentTarget;
